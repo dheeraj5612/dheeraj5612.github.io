@@ -1,0 +1,109 @@
+<svg class="dn-stack" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 540" role="img" aria-labelledby="dn-title">
+<title id="dn-title">Exploded isometric drawing of a processor, circuit board and base</title>
+<style>
+.dn-stack{display:block;width:100%;height:auto;--paper:#faf9f5;--ink:#101729;--blue:#2149ea;--line:#cbd0d9;--muted:#495469}
+.o{stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round}
+.f{fill:none;stroke:var(--ink);stroke-width:.8}
+.w{fill:none;stroke:#fff;stroke-width:.9}
+.p{fill:none;stroke:var(--ink);stroke-width:1;stroke-dasharray:5 4}
+text{font:500 11px ui-monospace,Menlo,monospace;letter-spacing:1.2px;fill:var(--ink)}
+.n{fill:var(--blue)}
+.a,.b{animation:dn-float 7s ease-in-out infinite alternate}
+.b{animation-duration:9s;animation-delay:-4s}
+@keyframes dn-float{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){.a,.b{animation:none}}
+</style>
+<defs>
+<pattern id="dn-grid" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="matrix(.866 .5 -.866 .5 270 396)"><path d="M30 0H0V30" fill="none" stroke="#cbd0d9"/></pattern>
+<pattern id="dn-hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M1 0V5" stroke="#101729" stroke-width="1.1"/></pattern>
+<pattern id="dn-pins" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.7" fill="#faf9f5"/></pattern>
+<linearGradient id="dn-fade" x2="0" y2="1"><stop offset=".2" stop-color="#000"/><stop offset=".65" stop-color="#fff"/></linearGradient>
+<mask id="dn-mask"><path d="M0 0H540V540H0Z" fill="url(#dn-fade)"/></mask>
+<linearGradient id="dn-top" x2="1" y2="1"><stop stop-color="#4a6dff"/><stop offset=".55" stop-color="#2149ea"/><stop offset="1" stop-color="#1636bd"/></linearGradient>
+<linearGradient id="dn-ivory" x2="1" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#ebe7da"/></linearGradient>
+<path id="dn-c" d="M128-6V6L10 74H-10L-128 6V-6L-10-74H10Z"/>
+<path id="dn-m" d="M203-5V5L9 117H-9L-203 5V-5L-9-117H9Z"/>
+<path id="dn-b" d="M220-9V9L16 127H-16L-220 9V-9L-16-127H16Z"/>
+<path id="dn-v" d="M114-52h0M106-40h0M114-28h0M106-8h0M114 16h0M108 28h0M114 42h0M102 54h0"/>
+<g id="dn-t" fill="none" stroke="#2149ea" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="1.7" d="M62-44h10l8-8h34M62-32h16l8-8h20M62-20h24l8-8h20M62-8h44M62 8h30l8 8h14M62 20h18l8 8h20M62 32h12l10 10h30M62 44h6l10 10h24"/>
+<use href="#dn-v" stroke-width="7"/><use href="#dn-v" stroke="#faf9f5" stroke-width="3"/>
+</g>
+<g id="dn-s" class="o">
+<path d="M-26-10L0 5V15L-26 0Z" fill="#34405c"/><path d="M26-10L0 5V15L26 0Z" fill="#101729"/>
+<path d="M0-25L26-10 0 5-26-10Z" fill="#59668a"/><path class="w" d="M0-19L16-10 0-1-16-10Z" opacity=".6"/>
+</g>
+<path id="dn-p" d="M0 0l22 12.7v9L0 9Z"/>
+<g id="dn-x" class="f"><path d="M-12 0H12M0-12V12"/><circle r="6"/></g>
+</defs>
+
+<path d="M0 0H540V540H0Z" fill="url(#dn-grid)" mask="url(#dn-mask)"/>
+<use href="#dn-x" x="24" y="24"/><use href="#dn-x" x="516" y="24"/><use href="#dn-x" x="24" y="516"/><use href="#dn-x" x="516" y="516"/>
+
+<g transform="translate(270 370)">
+<use href="#dn-b" y="34" fill="#101729" opacity=".13" transform="translate(9 0)"/>
+<path class="o" fill="#1b3cc8" d="M-220 9L-16 127V155L-220 37Z"/>
+<path class="o" fill="#3c60f4" d="M-16 127H16V155H-16Z"/>
+<path class="o" fill="#1430a4" d="M16 127L220 9V37L16 155Z"/>
+<path fill="url(#dn-hatch)" opacity=".6" d="M34 124L204 26V38L34 136Z"/>
+<g class="o" fill="#101729"><use href="#dn-p" x="-196" y="31"/><use href="#dn-p" x="-166" y="48.3"/><use href="#dn-p" x="-136" y="65.6"/></g>
+<circle cy="141" r="3.5" fill="#fff" class="o"/>
+<use href="#dn-b" class="o" fill="#7390ff"/>
+<path fill="#3155ec" d="M-220 9L-16 127-15 113-205 3Z"/><path fill="#1a3bc2" d="M16 127L220 9 205 3 15 113Z"/>
+<use href="#dn-b" class="o" fill="url(#dn-top)" transform="translate(0 -5) scale(.93)"/>
+<path class="f" d="M-16 127L-15 113M16 127L15 113M220 9L205 3M-220 9L-205 3"/>
+<g transform="matrix(.866 .5 -.866 .5 0 -5)">
+<path fill="#1230a8" stroke="#101729" d="M-108-108H108V108H-108Z"/>
+<path class="w" opacity=".65" d="M-100-100H100V100H-100ZM-91-91H91V91H-91ZM-82-82H82V82H-82ZM-73-73H73V73H-73ZM-64-64H64V64H-64ZM-55-55H55V55H-55ZM-46-46H46V46H-46Z"/>
+<path class="w" d="M46 46L108 108M46-46L108-108M-46 46L-108 108"/>
+<g fill="#faf9f5" stroke="#101729"><circle cx="115" cy="115" r="4"/><circle cx="115" cy="-115" r="4"/><circle cx="-115" cy="115" r="4"/></g>
+</g>
+<use href="#dn-m" fill="#101729" opacity=".22"/>
+</g>
+<path class="p" d="M69 270V370M471 270V370"/>
+<path class="p" style="stroke:#fff" d="M270 385V487"/>
+
+<g transform="translate(270 262)"><g class="b">
+<path class="o" fill="#ddd8c8" d="M-203 5L-9 117V129L-203 17Z"/>
+<path class="o" fill="#f3f0e6" d="M-9 117H9V129H-9Z"/>
+<path class="o" fill="#b9b6ab" d="M9 117L203 5V17L9 129Z"/>
+<path fill="url(#dn-hatch)" opacity=".45" d="M9 117L203 5V17L9 129Z"/>
+<path fill="none" stroke="#2149ea" stroke-width="1.5" d="M-203 11L-9 123H9L203 11"/>
+<use href="#dn-m" class="o" fill="url(#dn-ivory)"/>
+<g transform="matrix(.866 .5 -.866 .5 0 0)">
+<path fill="none" stroke="#495469" stroke-width="3" stroke-dasharray="2 5" d="M-116-108V108M-108 116H108M116 108V-108M108-116H-108"/>
+<use href="#dn-t"/><use href="#dn-t" transform="rotate(90)"/><use href="#dn-t" transform="rotate(180)"/><use href="#dn-t" transform="rotate(270)"/>
+<path class="o" fill="#d5d0bf" d="M-64-64H64V64H-64Z"/>
+<path fill="#101729" d="M-56-56H56V56H-56Z"/><path fill="url(#dn-pins)" d="M-56-56H56V56H-56Z"/>
+<path class="o" fill="#2149ea" d="M-24-24H24V24H-24Z"/><path class="w" d="M-17-17H17V17H-17ZM-17 0H17M0-17V17"/>
+</g>
+<use href="#dn-c" class="p"/>
+<use href="#dn-s" x="-159"/><use href="#dn-s" x="159"/><use href="#dn-s" y="95"/>
+</g></g>
+<path class="p" d="M144 142V262M396 142V262"/>
+<path class="p" style="stroke:#fff" d="M270 215V318"/><path class="p" d="M270 318V336"/>
+
+<g transform="translate(270 120)"><g class="a">
+<path class="o" fill="#1b3cc8" d="M-128 6L-10 74V100L-128 32Z"/>
+<path class="o" fill="#3c60f4" d="M-10 74H10V100H-10Z"/>
+<path class="o" fill="#1430a4" d="M10 74L128 6V32L10 100Z"/>
+<path fill="url(#dn-hatch)" opacity=".6" d="M10 74L128 6V22L10 90Z"/>
+<path class="o" fill="#f3f0e6" d="M-128 24L-10 92H10L128 24V32L10 100H-10L-128 32Z"/>
+<use href="#dn-c" class="o" fill="#8199ff"/>
+<path fill="#3155ec" d="M-128 6L-10 74-9 62-115 0Z"/><path fill="#1a3bc2" d="M10 74L128 6 115 0 9 62Z"/>
+<use href="#dn-c" class="o" fill="url(#dn-top)" transform="translate(0 -5) scale(.9)"/>
+<path class="f" d="M-10 74L-9 62M10 74L9 62M128 6L115 0M-128 6L-115 0"/>
+<g transform="matrix(.866 .5 -.866 .5 0 -5)">
+<path class="w" opacity=".75" d="M-60-60H60V60H-60Z"/>
+<path class="w" style="stroke-width:4;stroke-dasharray:1.5 5" opacity=".6" d="M-56-65H56M-56 65H56M-65-56V56M65-56V56"/>
+<path fill="#fff" fill-rule="evenodd" d="M-50-30H-30A30 30 0 0 1-30 30H-50ZM-38-18V18H-30A18 18 0 0 0-30-18ZM8 30V-30H20L38 8V-30H50V30H38L20-8V30Z"/>
+<circle cx="-50" cy="50" r="3.5" fill="#fff"/>
+</g>
+</g></g>
+
+<path class="f" d="M526 90H430L384 118M14 182H110L148 214M14 484H130L170 462"/>
+<g class="o" fill="#faf9f5"><circle cx="384" cy="118" r="3"/><circle cx="148" cy="214" r="3"/><circle cx="170" cy="462" r="3"/></g>
+<text x="430" y="83"><tspan class="n">01</tspan> PROCESSOR</text>
+<text x="14" y="175"><tspan class="n">02</tspan> BOARD</text>
+<text x="14" y="477"><tspan class="n">03</tspan> BASE</text>
+</svg>
