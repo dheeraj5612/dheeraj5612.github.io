@@ -2,11 +2,11 @@
 
 Static portfolio for [dheerajnamburu.com](https://dheerajnamburu.com/), published by GitHub Pages from the root of `main`. There is no build step and no framework: hand-written HTML and CSS plus small scripts for motion and consent-based analytics.
 
-The homepage pairs Microsoft engineering results with linked evidence for independent projects, a native app portfolio, career history, and contact options.
+The homepage includes Microsoft engineering results, selected projects, and 30 Mac apps. Each gallery entry links to a larger WebP screenshot; gallery.js adds filtering and keyboard navigation.
 
 The selected logo and favicon use a clipped corner D in navy, white, and blue, chosen after reviewing twenty concepts at 16 and 32 pixels. SVG, ICO, and Apple touch icon variants are in `assets/brand/`.
 
-The responsive homepage uses `home.css` and `orbit.js`. Orbit is a 96-frame Blender Cycles render of 156 plates and a moving core. The 1100px poster works without scripts. Reduced motion and data saver require opt-in. Scroll, drag or use the arrow keys to scrub. Each of the 24 WebP sheets in `assets/orbit/` contains four 640px frames in row-major order. The player keeps at most five sheets in its decoded image map. GitHub links distinguish source builds from published releases.
+The responsive homepage uses `home.css` and `orbit.js`. Orbit is a 96-frame Blender Cycles render of 156 plates and a moving core. The 1100px poster works without scripts. Scrolling drives the animation by default. Reduced motion removes easing and data saver avoids speculative decoding. The pause control is optional. Scroll, drag or use the arrow keys to scrub. Each of the 24 WebP sheets in `assets/orbit/` contains four 640px frames in row-major order. The player keeps at most five sheets in its decoded image map. GitHub links distinguish source builds from published releases.
 
 ## Pages
 
