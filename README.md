@@ -2,11 +2,11 @@
 
 Static portfolio for [dheerajnamburu.com](https://dheerajnamburu.com/), published by GitHub Pages from the root of `main`. There is no build step and no framework: hand-written HTML and CSS plus one small script.
 
-The first screen shows availability, name, role, a short introduction, contact buttons, four proof numbers, and a career strip. Engineering work, product previews, the product gallery, more projects (the utility portfolio and Daily Cynthia), earlier experience, skills, and contact follow.
+The homepage pairs Microsoft engineering results with linked evidence for independent projects, a native app portfolio, career history, and contact options.
 
 The selected logo and favicon use a clipped corner D in navy, white, and blue, chosen after reviewing twenty concepts at 16 and 32 pixels. SVG, ICO, and Apple touch icon variants are in `assets/brand/`.
 
-Phones show a short career summary, three work highlights, and a two column product grid with a full width FilmyCam row, in place of the longer introduction, career strip, and project text. Body text is 16px and nothing is smaller than 12px. Full career history and engineering detail remain below the first screen. Project cards reveal in a short staggered animation with gentle image settling; reduced motion disables these effects.
+The responsive homepage uses home.css and assets/stack.svg. The illustration respects reduced motion. GitHub links distinguish source builds from published releases.
 
 ## Pages
 
@@ -18,10 +18,10 @@ Phones show a short career summary, three work highlights, and a two column prod
 
 ## Styles
 
-- `styles.css`: design tokens as custom properties on `:root`, shared components (header, buttons, section heads, contact panel, footer, analytics consent bar and privacy dialog), and the homepage layout. Mobile first, breakpoints at 380px, 720px and 1080px.
+- `home.css`: homepage layout and components. `styles.css`: legacy shared components used by the utility directory and 404 page.
 - `utilities/utilities.css`: layout for the directory page only. It loads after `styles.css` and reuses its tokens.
 - `styles.css` opens with two fallback `@font-face` rules (`DM Sans Fallback`, `Instrument Serif Fallback`) that scale Arial and Times New Roman to the web font metrics, so text holds its place while the fonts load. Re-measure the overrides if a font file changes.
-- When `styles.css` or `analytics.js` changes, bump the `?v=` value on its tag in `index.html` and `404.html`, then regenerate the directory page (it copies the stylesheet link from the homepage). The `utilities.css` version is set inside `tools/gen_utilities.py`.
+- Bump stylesheet query versions in their consuming pages or template after changes. Analytics markup appears on the homepage and in the utility shell.
 
 ## Utility directory
 
@@ -33,7 +33,7 @@ Data is in `tools/utilities.json`, one record per site with `slug`, `name`, `url
 python3 tools/gen_utilities.py .
 ```
 
-The script copies the header, contact section, footer and consent markup from `index.html`, so run it again after changing those. It stops with an error if a thumbnail is missing, a category is unknown, or the totals are not 50 sites, 33 live and 17 previews. Those numbers also appear in the page copy inside the script, so update both together.
+The directory has its own header, contact, footer and consent template in `tools/utility-shell.html` so changes to homepage layout do not break regeneration.
 
 ## Local preview
 
