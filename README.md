@@ -2,7 +2,7 @@
 
 Static portfolio for [dheerajnamburu.com](https://dheerajnamburu.com/), published by GitHub Pages from the root of `main`. There is no build step and no framework: hand-written HTML and CSS plus small scripts for motion and consent-based analytics.
 
-The homepage includes Microsoft engineering results, selected projects, and 30 Mac apps. Each gallery entry links to a larger WebP screenshot; gallery.js adds filtering and keyboard navigation.
+The homepage includes Microsoft engineering results, selected projects, 22 Chrome extensions and 30 Mac apps. Each gallery entry links to a larger WebP screenshot; gallery.js adds filtering and keyboard navigation.
 
 The selected logo and favicon use a clipped corner D in navy, white, and blue, chosen after reviewing twenty concepts at 16 and 32 pixels. SVG, ICO, and Apple touch icon variants are in `assets/brand/`.
 
