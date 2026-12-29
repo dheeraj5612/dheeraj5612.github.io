@@ -419,17 +419,24 @@ body:has(#viewer[open]) {overflow:hidden}
 
 #extensions { padding-block:clamp(22px,2.4vw,32px) 0 }
 #extension-title { margin:8px 0 22px }
-.ext-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 24px; list-style:none }
-.ext-list.featured { grid-template-columns:repeat(4,minmax(0,1fr)) }
-.ext-list li { display:flex; align-items:start; padding:12px 0; gap:12px; border-top:1px solid var(--line) }
-.ext-list img { flex:none; margin-top:2px }
-.ext-list h3 { font-size:16px; line-height:1.25; letter-spacing:-.02em; text-wrap:balance }
-.ext-list p { font-size:14px; color:var(--muted); line-height:1.4; margin-top:5px }
-.ext-more summary { list-style:none; display:flex; align-items:center; justify-content:space-between; cursor:pointer; font-size:15px; font-weight:600; color:var(--blue); border-block:1px solid var(--line); padding:12px 0 }
-.ext-more summary::-webkit-details-marker {display:none}
-.ext-more summary::after {content:"+";font:22px/1 monospace}
-.ext-more[open] summary::after {content:"−"}
-.ext-more summary:hover {color:var(--ink)}
-.ext-more:not([open]) summary span:last-child,.ext-more[open] summary span:first-child {display:none}
-@media(max-width:1020px){.ext-list,.ext-list.featured{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.ext-list,.ext-list.featured{grid-template-columns:1fr}.ext-list li{padding:12px 0}.ext-list img{width:34px;height:34px}}
+.extension-grid a {background:#e3e8f4;display:flex;align-items:flex-start;justify-content:center;padding:7%;aspect-ratio:1.23}
+.extension-grid li:nth-child(3n+2) a {background:#e6ede8}
+.extension-grid li:nth-child(3n) a {background:#efe6da}
+.extension-grid a img {height:auto;width:100%;margin-block:auto;box-shadow:0 2px 8px #10172920}
+.extension-grid h3 {line-height:1.15;min-height:2.3em;margin:8px 0 4px;font-size:16px;overflow-wrap:anywhere}
+.extension-grid .app-icon {width:30px;height:30px}
+#viewer.extension-view img {background:#e3e8f4;padding:12px;height:67svh;object-fit:scale-down}
+#viewer.extension-view {width:min(94vw,850px)}
+.viewer-bar h3 {line-height:1.15;overflow-wrap:anywhere}
+.viewer-bar button {flex:none}
+.cg-shots a {cursor:zoom-in}
+.cg-links {display:flex;justify-content:space-between;gap:4px;background:#d8e0fb;padding:0 8px}
+.cg-links a {padding:8px 2px;font-size:13px;font-weight:600;color:#173cba}
+.cg-links a::after {content:' +'}
+.cg-links a:hover {text-decoration:underline}
+@media(max-width:680px){
+ .extension-grid h3 {font-size:14px}
+ .extension-grid li .app-icon {width:24px;height:24px}
+ .viewer-bar h3 {font-size:15px}
+ #viewer:not(.extension-view) img {height:60vw}
+}

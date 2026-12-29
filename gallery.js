@@ -3,9 +3,9 @@
   const filters = root.querySelector('.filters');
   const gallery = root.querySelector('.gallery');
   const cards = Array.from(gallery.children);
-  const dialog = root.querySelector('dialog');
+  const dialog = document.querySelector('#viewer');
   const [prev, next, close] = dialog.querySelectorAll('button');
-  let visible = cards;
+  let visible = [];
   let index = 0;
   filters.hidden = false;
   filters.addEventListener('click', event => {
@@ -14,26 +14,32 @@
     for (const option of filters.children) option.setAttribute('aria-pressed', String(option === button));
     const group = button.textContent;
     for (const card of cards) card.hidden = group !== 'All' && group !== card.dataset.group;
-    visible = cards.filter(card => !card.hidden);
   });
   if (!dialog.showModal) return;
   function show(i) {
     index = (i + visible.length) % visible.length;
-    const card = visible[index];
-    const name = card.querySelector('h3').textContent;
+    const link = visible[index];
+    const card = link.closest('li');
+    const title = card ? card.querySelector('h3').textContent : 'CommandGate';
+    const caption = card ? card.querySelector('p') : link.closest('article').querySelector('.project-description');
+    const name = card ? title : title + ': ' + (link.textContent.trim() || 'Work queue');
     dialog.querySelector('h3').textContent = name;
-    dialog.querySelector('p').textContent = card.querySelector('p').textContent;
+    dialog.querySelector('p').textContent = caption.textContent;
     const shot = dialog.querySelector('img');
-    shot.alt = name + ' window';
-    shot.src = card.querySelector('a').href;
+    shot.alt = name + ' screenshot';
+    shot.src = link.href;
     if (!dialog.open) dialog.showModal();
   }
-  gallery.addEventListener('click', event => {
-    const link = event.target.closest('a');
-    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    show(visible.indexOf(link.closest('li')));
-  });
+  for (const group of document.querySelectorAll('.gallery, .cg-shots')) {
+    group.addEventListener('click', event => {
+      const link = event.target.closest('a');
+      if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      visible = Array.from(group.querySelectorAll('a')).filter(a => !a.closest('[hidden]'));
+      dialog.classList.toggle('extension-view', group.classList.contains('extension-grid'));
+      show(visible.indexOf(link));
+    });
+  }
   prev.onclick = () => show(index - 1);
   next.onclick = () => show(index + 1);
   close.onclick = () => dialog.close();
