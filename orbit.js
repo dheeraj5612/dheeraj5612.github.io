@@ -81,7 +81,7 @@
     if (!active) return;
     const mobile = narrow.matches;
     const height = mobile ? art.offsetHeight : pinned.offsetHeight;
-    const pin = (document.documentElement.clientHeight - height) / 2;
+    const pin = (document.documentElement.clientHeight - (mobile ? height : grid.offsetHeight)) / 2;
     const top = mobile ? Math.max(0, pin) : Math.min(0, pin);
     hero.style.setProperty('--pin', top + 'px');
     distance = (mobile ? grid : hero).offsetHeight - height;
