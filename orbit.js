@@ -44,7 +44,7 @@
       const img = new Image();
       loading.add(i);
       img.decoding = 'async';
-      img.src = 'assets/orbit/' + String(i).padStart(2,'0') + '.webp';
+      img.src = 'assets/orbit/' + String(i).padStart(2,'0') + '.webp?v=2';
       img.decode().then(() => {
         if (!active) return;
         loaded.set(i, img);
