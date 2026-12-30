@@ -79,22 +79,21 @@
   }
   function measure() {
     if (!active) return;
-    const mobile = narrow.matches;
-    const height = mobile ? art.offsetHeight : pinned.offsetHeight;
-    const pin = (document.documentElement.clientHeight - (mobile ? height : grid.offsetHeight)) / 2;
-    const top = mobile ? Math.max(0, pin) : Math.min(0, pin);
-    hero.style.setProperty('--pin', top + 'px');
-    distance = (mobile ? grid : hero).offsetHeight - height;
-    start = hero.getBoundingClientRect().top + scrollY - top;
-    if (mobile) {
-      const copy = grid.querySelector('.hero-copy');
-      start = copy.getBoundingClientRect().bottom + scrollY + parseFloat(getComputedStyle(art).marginTop) - top;
-      distance = grid.getBoundingClientRect().bottom + scrollY - parseFloat(getComputedStyle(grid).paddingBottom) - start - top - height;
+    const viewport = document.documentElement.clientHeight;
+    if (narrow.matches) {
+      // Scrub during natural scrolling with enough travel even in landscape.
+      const artTop = art.getBoundingClientRect().top + scrollY;
+      const travel = Math.max(viewport - art.offsetHeight, viewport / 2);
+      start = Math.max(0, artTop - travel);
+      distance = Math.max(1, artTop - start);
+    } else {
+      const top = Math.min(0, (viewport - grid.offsetHeight) / 2);
+      hero.style.setProperty('--pin', top + 'px');
+      // Include the header's scroll distance before the desktop hero pins.
+      const pinStart = hero.getBoundingClientRect().top + scrollY - top;
+      start = Math.min(0, pinStart);
+      distance = Math.max(1, hero.offsetHeight - pinned.offsetHeight + pinStart - start);
     }
-    // Start moving as the header leaves, not only after the hero pins.
-    const lead = Math.min(Math.max(0, start), mobile ? height * .65 : start);
-    start -= lead;
-    distance = Math.max(distance + lead, 1);
     scroll();
   }
   const resize = new ResizeObserver(measure);
